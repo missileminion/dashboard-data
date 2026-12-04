@@ -225,6 +225,33 @@
    "weight": 130.07,
    "reps": 12,
    "sets": 3
+  },
+  {
+   "id": 1796347763527,
+   "date": "2026-12-03",
+   "day": "Pull",
+   "exercise": "Lat pulldown",
+   "weight": 122,
+   "reps": 8,
+   "sets": 3
+  },
+  {
+   "id": 1796348071193,
+   "date": "2026-12-03",
+   "day": "Pull",
+   "exercise": "Lat pulldown",
+   "weight": 122,
+   "reps": 8,
+   "sets": 3
+  },
+  {
+   "id": 1796348071535,
+   "date": "2026-12-03",
+   "day": "Pull",
+   "exercise": "Lat pulldown",
+   "weight": 122,
+   "reps": 8,
+   "sets": 3
   }
  ],
  "deleted": [
