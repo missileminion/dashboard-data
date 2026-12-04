@@ -243,6 +243,15 @@
    "weight": 90,
    "reps": 8,
    "sets": 3
+  },
+  {
+   "id": 1796349202533,
+   "date": "2026-12-03",
+   "day": "Pull",
+   "exercise": "Lat pulldown",
+   "weight": 122,
+   "reps": 8,
+   "sets": 3
   }
  ],
  "deleted": [
