@@ -333,6 +333,60 @@
    "weight": 80,
    "reps": 8,
    "sets": 3
+  },
+  {
+   "id": 1797371693181,
+   "date": "2026-12-15",
+   "day": "Push",
+   "exercise": "Machine shoulder press",
+   "weight": 70,
+   "reps": 8,
+   "sets": 3
+  },
+  {
+   "id": 1797372303735,
+   "date": "2026-12-15",
+   "day": "Push",
+   "exercise": "Machine chest press",
+   "weight": 50,
+   "reps": 8,
+   "sets": 3
+  },
+  {
+   "id": 1797373357475,
+   "date": "2026-12-15",
+   "day": "Push",
+   "exercise": "Cable lateral raise",
+   "weight": 88.18,
+   "reps": 8,
+   "sets": 3
+  },
+  {
+   "id": 1797373385507,
+   "date": "2026-12-15",
+   "day": "Push",
+   "exercise": "Cable lateral raise",
+   "weight": 44.09,
+   "reps": 8,
+   "sets": 3
+  },
+  {
+   "id": 1797373394736,
+   "date": "2026-12-15",
+   "day": "Push",
+   "exercise": "Pec deck",
+   "weight": 55,
+   "reps": 8,
+   "sets": 3
+  },
+  {
+   "id": 1797373688383,
+   "date": "2026-12-15",
+   "day": "Push",
+   "exercise": "Cable triceps pushdown",
+   "weight": 46,
+   "reps": 8,
+   "sets": 3
   }
  ],
  "deleted": [
